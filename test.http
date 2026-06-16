@@ -1,0 +1,36 @@
+
+
+GET http://localhost:4004/businesspartner/BusinessPartners
+Accept: application/json
+
+
+
+###
+
+# POST http://localhost:4004/businesspartner/BusinessPartners
+# Content-Type: application/json
+# x-api-key: 9GiExgDJNKKvYEjQl5CvQdMch1gAW8ek
+
+# {
+#   "businessPartnerNumber": "BP100001",
+#   "vendorCode": "VEND1001",
+#   "customerCode": "CUST1001",
+#   "businessPartnerName1": "ABC Trading Pvt Ltd",
+#   "businessPartnerName2": "ABC Trading",
+#   "partnerType_ID": 1,
+#   "street": "MG Road",
+#   "city": "Bangalore",
+#   "houseNumber": "45A",
+#   "addressLine1": "ABC Trading Pvt Ltd",
+#   "addressLine2": "4th Floor, Business Park",
+#   "addressLine3": "Near Central Mall",
+#   "postalCode": "560001",
+#   "country": "India",
+#   "extension": "123",
+#   "email": "contact@abctrading.com",
+#   "faxNumber": "+91-80-12345678",
+#   "poBox": "PO12345",
+#   "mobile": "+919876543210",
+#   "countryKey_code": "IN",
+#   "isMarkedForDeletion": false
+# }

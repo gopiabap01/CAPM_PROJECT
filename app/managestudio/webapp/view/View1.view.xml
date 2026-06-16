@@ -1,0 +1,10 @@
+<mvc:View controllerName="managestudio.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <HBox id="hbox" class="sapUiSmallMargin">
+            <Button id="btn1" text="Go back" press="onbackpress"/>
+            <Button id="btn2" text="Create Sales Order" press="onCreateSalesOrderPress"/>
+        </HBox>
+    </Page>
+</mvc:View>

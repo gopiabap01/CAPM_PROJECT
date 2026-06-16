@@ -1,0 +1,64 @@
+{
+  "name": "capbms",
+  "version": "1.0.0",
+  "description": "SAP CAP BMS Project for SO/PO Handlings",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch-sapbp": "cds watch --open sapbp/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-soapp": "cds watch --open soapp/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-managestudio": "cds watch --open managestudio/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "keywords": [
+    "SAP",
+    "CAP",
+    "HANA",
+    "CI/CD",
+    "CF",
+    "Odata"
+  ],
+  "author": "Himanshu Singh",
+  "license": "MIT",
+  "dependencies": {
+    "@cap-js-community/odata-v2-adapter": "^1.15.12",
+    "@cap-js/sqlite": "^2.4.0",
+    "@sap-cloud-sdk/http-client": "^4.7.0",
+    "@sap/cds": "^9.9.1",
+    "@sap/cds-dk": "^9.9.2",
+    "sqlite": "^3.0.6"
+  },
+  "devDependencies": {
+    "cds-plugin-ui5": "^0.13.0",
+    "express": "^5.2.1"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite"
+      },
+      "Northwind": {
+        "kind": "odata",
+        "credentials": {
+          "url": "https://services.odata.org/V4/Northwind/Northwind.svc/"
+        }
+      },
+      "BusinessPartner": {
+        "kind": "odata",
+        "credentials": {
+          "url": "https://sandbox.api.sap.com/PackagingAgreementsCollaboration/odata/v4/MasterDataService",
+          "headers": {
+            "APIKey": "9GiExgDJNKKvYEjQl5CvQdMch1gAW8ek",
+            "Accept": "application/json"
+          }
+        }
+      }
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/sapbp",
+    "app/soapp"
+  ]
+}

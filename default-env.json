@@ -1,0 +1,21 @@
+{
+  "VCAP_SERVICES": {
+    "destination": [
+      {
+        "name": "destination",
+        "label": "destination",
+        "credentials": {
+          "destinations": [
+            {
+              "Name": "NORTHWIND",
+              "Type": "HTTP",
+              "URL": "https://services.odata.org/V4/Northwind/Northwind.svc",
+              "Authentication": "NoAuthentication",
+              "ProxyType": "Internet"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

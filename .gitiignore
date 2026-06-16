@@ -1,0 +1,153 @@
+########################################
+# 🔐 Secrets & Environment Variables
+########################################
+.env
+.env.*
+*.env
+*.local
+*.secret
+secrets.*
+config/secrets.yml
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+########################################
+# 📦 Dependency Directories
+########################################
+node_modules/
+bower_components/
+vendor/
+packages/
+jspm_packages/
+
+########################################
+# 🏗 Build Outputs
+########################################
+dist/
+build/
+out/
+release/
+debug/
+tmp/
+temp/
+.cache/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+
+########################################
+# 📝 Logs
+########################################
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+########################################
+# 💻 OS Generated Files
+########################################
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.swo
+*~
+
+########################################
+# 🧠 IDE / Editor Files
+########################################
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.sublime-workspace
+*.sublime-project
+
+########################################
+# 🐍 Python
+########################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+venv/
+env/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+
+########################################
+# ☕ Java
+########################################
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+target/
+
+########################################
+# 🐘 PHP
+########################################
+composer.lock
+vendor/
+
+########################################
+# 🐹 Go
+########################################
+bin/
+pkg/
+*.test
+
+########################################
+# 🦀 Rust
+########################################
+target/
+Cargo.lock
+
+########################################
+# 🧪 Testing
+########################################
+coverage/
+.nyc_output/
+
+########################################
+# 🐳 Docker
+########################################
+docker-compose.override.yml
+
+########################################
+# 🔥 Firebase
+########################################
+.firebase/
+.firebaserc
+
+########################################
+# ☁️ Serverless
+########################################
+.serverless/
+
+########################################
+# 📊 Misc
+########################################
+*.bak
+*.tmp
+*.temp
+*.orig
+*.rej
